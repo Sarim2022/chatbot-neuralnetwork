@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <title>AI Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=4" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="chat-card" id="chatCard" role="application" aria-label="Live chat">
+        <header class="chat-header" id="chatHeader">
+          <div class="header-left">
+            <div class="avatar">
+              <img
+                src="./chatboticon.png"
+                alt=""
+                class="avatar-img"
+                width="44"
+                height="44"
+                decoding="async"
+              />
+            </div>
+            <div class="header-text">
+              <h1 class="header-title">AI Chatbot</h1>
+              <div class="status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span class="status-text">Online</span>
+              </div>
+            </div>
+          </div>
+          <div class="header-credit" aria-label="Author">
+            <span class="header-credit-line">Made by Sarim</span>
+            <span class="header-credit-line">Neural network assignment</span>
+          </div>
+        </header>
+
+        <div class="chat-body" id="chatBody">
+          <div class="placeholder" id="placeholder">
+            <p class="placeholder-text">Talk to chatbot</p>
+          </div>
+          <div class="messages" id="messages" aria-live="polite"></div>
+        </div>
+
+        <div class="typing-row" id="typingRow" hidden>
+          <span class="typing-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="typing-label">Bot is typing...</span>
+        </div>
+
+        <footer class="chat-footer">
+          <label class="sr-only" for="messageInput">Message</label>
+          <input
+            type="text"
+            id="messageInput"
+            class="message-input"
+            placeholder="Type something..."
+            autocomplete="off"
+            inputmode="text"
+            enterkeyhint="send"
+          />
+          <button type="button" class="send-btn" id="sendBtn" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M3.4 20.4l17.45-7.48a1 1 0 0 0 0-1.84L3.4 3.6a.993.993 0 0 0-1.39 1.15L4.57 12l-2.56 7.25a.992.992 0 0 0 1.39 1.15z"
+              />
+            </svg>
+          </button>
+        </footer>
+      </div>
+    </div>
+    <script src="script.js?v=4"></script>
+  </body>
+</html>
